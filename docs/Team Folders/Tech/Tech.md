@@ -18,12 +18,14 @@ tags:
 	- Possibly the biggest system. Passengers must detect how and where you are driving, analyze their dialogue options, and queue them properly. 
 - **[[Arcade Mode]]**
 	- Infinite game mode that randomly selects passengers and routes on a timer. Ignores persistent plot-related flags or passenger memory. Used for testing and keeping game-systems separate from hard-coded progression systems.
+- Damage and Dying
 
 **PRIORITY 2:**
 - **[[Story Mode]]**
 	- Story (Core) game mode with persistent memory and pre-authored order of passengers and events. 
 - **[[Saving and Loading]]**
 	- Money can be used at auto-body shops to save progress. Gives players control, but can't abuse save-scumming. Passengers can use bribes to get the player to do immoral or dangerous things. 
+- Camera
 
 **PRIORITY 3:**
 - **[[AI Cars]]**
